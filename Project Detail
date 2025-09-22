@@ -1,0 +1,36 @@
+# Deep-learning
+
+A project by Jason Donghyun Woo and Sungmin Kim to understand and apply deep-learning in the industrial field.
+
+## Table of Contents
+
+- [Project Overview](#project-overview)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Dataset](#dataset)
+- [Models](#models)
+- [Results](#results)
+- [Contributors](#contributors)
+- [License](#license)
+
+## Project Overview
+
+Briefly describe the purpose and goals of your project.  
+Example:  
+This project explores various deep learning techniques and their applications to real-world industrial problems. Our goal is to implement, experiment with, and analyze deep learning models to solve practical challenges.
+
+## Installation
+
+Instructions to set up the environment and install dependencies.
+
+```bash
+# Clone the repository
+git clone https://github.com/wltjdvps1245/Deep-learning.git
+cd Deep-learning
+
+# (Optional) Create a virtual environment
+python -m venv venv
+source venv/bin/activate  # On Windows use: venv\Scripts\activate
+
+# Install required packages
+pip install -r requirements.txt
